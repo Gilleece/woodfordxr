@@ -95,6 +95,13 @@ a { color: inherit; }
 .stores a span { display: inline-block; margin-left: .35em; transition: transform .25s; }
 .stores a:hover, .stores a:focus-visible { border-color: #fff; text-shadow: -.05em 0 var(--red), .05em 0 var(--cyan); }
 .stores a:hover span { transform: translate(.15em, -.15em); }
+.avail.next { margin-top: 1.6rem; }
+.avail.next::before { background: var(--mute); box-shadow: none; }
+.stores .soon {
+  display: inline-block; color: var(--mute); font-weight: 700; font-stretch: 112%; cursor: default;
+  font-size: clamp(1.3rem, 2.4vw, 2rem); line-height: 1.1;
+}
+.stores .soon small { display: block; margin-top: .5rem; font-size: .8rem; font-weight: 500; font-stretch: 100%; }
 .note { grid-column: 1 / -1; margin: .4rem 0 0; font-size: .72rem; color: var(--mute); letter-spacing: .04em; }
 .note::before { content: ""; display: inline-block; width: 1.4em; height: .55em; margin-right: .6em; vertical-align: -.02em;
   background: linear-gradient(90deg, var(--red) 0 50%, var(--cyan) 50% 100%); border-radius: 2px; opacity: .9; }
@@ -171,7 +178,7 @@ a { color: inherit; }
   .top nav { gap: 1rem; }
   .hero { min-height: calc(100svh - 3.5rem); }
   .hero-foot { grid-template-columns: 1fr; gap: 1.4rem; }
-  .stores a { font-size: 1.45rem; }
+  .stores a, .stores .soon { font-size: 1.45rem; }
   .app, .app-head { grid-template-columns: 1fr; }
   .spec { grid-template-columns: 1fr; }
   .spec dt { padding-bottom: 0; border-bottom: 0; }
